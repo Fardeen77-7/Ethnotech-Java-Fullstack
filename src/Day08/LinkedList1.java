@@ -30,7 +30,7 @@ public class LinkedList1 {
             return;
         }
         Node temp=head;
-        for(int i=1;i<index-1;i++){
+        for(int i=0;i<index-1;i++){
             temp=temp.next;
         }
         Node newnode=new Node(value,temp.next);
@@ -57,6 +57,7 @@ public class LinkedList1 {
         Node newnode=new Node(value);
         tail.next=newnode;
         tail=newnode;
+        size++;
     }
     Node get(int index)
     {
